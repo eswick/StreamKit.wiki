@@ -1,5 +1,3 @@
-# IOStream
-
 IOStream is a general-use class that allows you to interface with Unix file descriptors.
 
 ## Example:
