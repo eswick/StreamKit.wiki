@@ -47,3 +47,9 @@ var flags = FileFlags(rawValue: 0o775)
 var fstream = try FileStream(path: "/Users/eswick/Desktop/newfile", mode: .Create, creationFlags: flags)
 // ...
 ```
+
+```swift
+// open device and read from it
+var urandom = try FileStream(path: "/dev/urandom", mode: .Open)
+print(try urandom.read(15))
+```
