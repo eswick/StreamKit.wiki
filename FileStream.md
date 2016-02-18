@@ -30,7 +30,7 @@ The `FileMode` enumeration is used to specify how the operating system should op
 # Examples
 
 ```swift
-// Open a file, or create it if it doesn't exist. Write a string to it
+// open a file, create it if it doesn't exist, and write to it
 do {
     var fstream = try FileStream(path: "/Users/eswick/Desktop/testfile")
 } catch let e as FileStreamError.FileNotFound {
@@ -42,8 +42,8 @@ try fstream.write("Hello, world!")
 ```
 
 ```swift
-// create a new file
+// create a new file, truncating it if it already exists
 var flags = FileFlags(rawValue: 0o775)
 var fstream = try FileStream(path: "/Users/eswick/Desktop/newfile", mode: .Create, creationFlags: flags)
-// write to stream
+// ...
 ```
